@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>샤크 브라우저 개인정보처리방침 · Shark Browser privacy policy</title>
+<meta name="description" content="샤크 브라우저가 어떤 정보를 다루고, 어디에 보관하고, 어떻게 지우는지 설명합니다. How Shark Browser handles information.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b3a5b'/%3E%3Cpath d='M5 24c4-10 10-15 19-16-4 5-4 10 1 16z' fill='%2363cbf6'/%3E%3C/svg%3E">
+<!-- docs/PRIVACY_POLICY.md와 play/privacy/make/policy.en.md에서 만든 파일이에요. 여기서 직접 고치지 마세요. -->
+<style>
+:root {
+  --bg: #f3f8fb; --card: #ffffff; --text: #16232c; --soft: #4d6170; --line: #d5e2ea;
+  --accent: #0a6496; --tint: #e3f2fa; --care: #fff3da; --care-line: #e2a93b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b141b; --card: #121f28; --text: #e4edf2; --soft: #a3b6c2; --line: #263a47;
+    --accent: #77ccf6; --tint: #12303f; --care: #33280f; --care-line: #b98a2e;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 1.0625rem/1.75 system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: break-word;
+}
+:lang(ko) { word-break: keep-all; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.bar { position: sticky; top: 0; z-index: 1; background: var(--card); border-bottom: 1px solid var(--line); }
+.bar div { max-width: 60rem; margin: 0 auto; padding: .35rem 1.15rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; }
+.bar b { font-size: 1rem; }
+.bar nav { display: flex; gap: .25rem; margin-right: -.75rem; }
+.bar nav a { display: block; padding: .5rem .75rem; min-height: 2.75rem; font-size: .95rem; font-weight: 600; }
+main { max-width: 60rem; margin: 0 auto; padding: 0 1.15rem 3rem; }
+article { padding-top: 2rem; }
+article + article { margin-top: 4rem; border-top: 3px solid var(--line); }
+article, section, .toc { scroll-margin-top: 4.5rem; }
+h1 { margin: 0 0 1rem; font-size: clamp(1.6rem, 1.2rem + 2vw, 2.2rem); line-height: 1.35; text-wrap: balance; }
+h2 { margin: 3rem 0 .75rem; font-size: 1.35rem; line-height: 1.45; text-wrap: balance; }
+h2 .num { color: var(--accent); }
+h3 { margin: 2rem 0 .5rem; font-size: 1.1rem; line-height: 1.5; }
+p, ul, .facts { margin: .75rem 0; }
+p, li { max-width: 44rem; }
+ul { padding-left: 1.25rem; }
+li { margin: .4rem 0; }
+li::marker { color: var(--accent); }
+.facts div { display: flex; gap: .75rem; }
+.facts dt { flex: 0 0 auto; min-width: 4.5rem; color: var(--soft); }
+.facts dd { margin: 0; }
+.glance { margin: 1.75rem 0; padding: 1.15rem 1.25rem; background: var(--tint); border-radius: 1rem; }
+.glance h2 { margin: 0 0 .5rem; font-size: 1.15rem; }
+.glance ul { margin-bottom: 0; }
+.toc { margin: 1.5rem 0; }
+.toc summary { cursor: pointer; padding: .5rem 0; font-weight: 600; color: var(--accent); }
+.toc ol { margin: 0; padding-left: 1.75rem; }
+.toc li { margin: 0; }
+.toc a { display: inline-block; padding: .3rem 0; }
+.care { padding: .9rem 1.1rem; background: var(--care); border-left: 4px solid var(--care-line); border-radius: .5rem; }
+table { width: 100%; margin: 1rem 0; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); font-size: .95rem; line-height: 1.6; }
+th, td { padding: .7rem .8rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+thead th { background: var(--tint); font-size: .9rem; }
+tbody tr:last-child > * { border-bottom: 0; }
+.cols5 tbody th { width: 14%; }
+.cols4 tbody th { width: 22%; }
+.cols3 tbody th { width: 30%; }
+@media (max-width: 47.99rem) {
+  table, tbody, tr, tbody th, td { display: block; width: auto !important; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table { background: none; border: 0; font-size: 1rem; line-height: 1.7; }
+  tbody tr { margin: .75rem 0; padding: .9rem 1.05rem; background: var(--card); border: 1px solid var(--line); border-radius: .9rem; }
+  tbody th, td { padding: 0; border: 0; }
+  tbody th { font-size: 1.05rem; }
+  td { display: grid; grid-template-columns: 5.6rem 1fr; gap: .75rem; margin-top: .4rem; }
+  td::before { content: attr(data-label); font-size: .85rem; line-height: 2; color: var(--soft); }
+  :lang(en) > * td::before { line-height: 1.5; padding-top: .2rem; }
+}
+mark.fill { padding: .1em .35em; background: #ffe14d; color: #2b2200; font-weight: 700; border: 2px dashed #a87900; border-radius: .35em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.todo { display: none; margin: 1.25rem 0 0; padding: .9rem 1.1rem; background: #ffe14d; color: #2b2200; border-radius: .75rem; font-weight: 600; }
+body:has(mark.fill) .todo { display: block; }
+.other { margin-top: 2.5rem; }
+@media print { .bar, .toc, .other { display: none; } body { background: none; } }
+</style>
+</head>
+<body>
+<header class="bar"><div>
+<b>샤크 브라우저</b>
+<nav aria-label="언어 선택 / Language"><a href="#ko" lang="ko" hreflang="ko">한국어</a><a href="#en" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main>
+<p class="todo">아직 올리면 안 돼요. 노란색으로 표시된 곳을 채워 주세요. 모두 채우면 이 안내는 사라져요.</p>
+<article id="ko" lang="ko">
+<h1>샤크 브라우저 개인정보처리방침</h1>
+<p><a href="#en" lang="en" hreflang="en">Read this policy in English</a></p>
+<dl class="facts">
+<div><dt>앱</dt><dd>샤크 브라우저 (Shark Browser, 휴대전화에는 ‘샤크’로 표시됩니다)</dd></div>
+<div><dt>개발자</dt><dd>샤크 브라우저(Shark Browser)</dd></div>
+<div><dt>시행일</dt><dd>2026년 12월 23일</dd></div>
+</dl>
+<p>개발자는 앱을 쓰는 분의 개인정보를 소중히 여기며 「개인정보 보호법」을 지킵니다. 이 방침은 앱이 어떤 정보를 다루고, 어디에 보관하고, 어디로 전달하며, 어떻게 지우는지 알려 드립니다.</p>
+<section class="glance" aria-labelledby="ko-glance">
+<h2 id="ko-glance">한눈에 보기</h2>
+<ul><li><strong>개발자는 이용자의 정보를 모으지 않습니다.</strong> 회원 가입이 없고, 이용자 정보를 받는 서버도 없습니다.</li><li><strong>앱에는 광고, 이용 분석, 오류 수집 도구가 없습니다.</strong></li><li><strong>방문 기록, 북마크, 다운로드 목록은 휴대전화 안에만 저장합니다.</strong> 언제든지 직접 지울 수 있습니다.</li><li><strong>앱은 이용자가 여는 웹사이트, 이용자가 고른 검색 엔진, 받을 파일이 있는 서버에 연결합니다.</strong> 이때 무엇이 전달되는지는 3번에 적었습니다.</li><li><strong>카메라, 마이크, 위치는 웹사이트가 요청하고 이용자가 허용했을 때만 그 웹사이트가 씁니다.</strong></li></ul>
+</section>
+<details class="toc"><summary>목차</summary><ol><li><a href="#ko-1">개발자가 처리하는 개인정보</a></li><li><a href="#ko-2">휴대전화 안에 저장되는 정보</a></li><li><a href="#ko-3">앱 밖으로 전달되는 정보</a></li><li><a href="#ko-4">QR로 파일을 보낼 때</a></li><li><a href="#ko-5">앱 접근권한</a></li><li><a href="#ko-6">정보를 지우는 방법과 파기</a></li><li><a href="#ko-7">정보를 안전하게 지키는 방법</a></li><li><a href="#ko-8">쿠키</a></li><li><a href="#ko-9">제3자 제공, 처리 위탁, 국외 이전</a></li><li><a href="#ko-10">이용자와 법정대리인의 권리</a></li><li><a href="#ko-11">어린이의 개인정보</a></li><li><a href="#ko-12">개인정보 보호책임자와 문의처</a></li><li><a href="#ko-13">도움받을 수 있는 기관</a></li><li><a href="#ko-14">방침이 바뀔 때</a></li></ol></details>
+<section id="ko-1" aria-labelledby="ko-1-h">
+<h2 id="ko-1-h"><span class="num">1.</span> 개발자가 처리하는 개인정보</h2>
+<p>개발자는 앱을 통해 이용자의 개인정보를 수집하지 않습니다. 앱이 다루는 정보는 휴대전화 안에만 저장되거나(2번), 이용자가 여는 웹사이트나 파일이 있는 서버로 휴대전화에서 바로 전달됩니다(3번). 어느 쪽도 개발자에게는 오지 않습니다.</p>
+<p>이용자가 이메일로 문의했을 때만 다음 정보를 처리합니다.</p>
+<table role="table" class="cols4"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">목적</th><th role="columnheader" scope="col">항목</th><th role="columnheader" scope="col">법적 근거</th><th role="columnheader" scope="col">보관 기간</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">문의에 답하고 문제를 해결하기</th><td role="cell" data-label="항목"><span>이메일 주소, 이용자가 메일에 적거나 첨부한 내용</span></td><td role="cell" data-label="법적 근거"><span>「개인정보 보호법」 제15조제1항제4호 (이용자가 요청한 일을 처리하는 데 필요한 경우)</span></td><td role="cell" data-label="보관 기간"><span>문의 처리가 끝날 때까지</span></td></tr>
+</tbody></table>
+<p>처리가 끝나 필요 없어진 메일은 지체 없이 지웁니다. 다른 법령에 따라 보관해야 하면 그 기간 동안 따로 보관합니다.</p>
+</section>
+<section id="ko-2" aria-labelledby="ko-2-h">
+<h2 id="ko-2-h"><span class="num">2.</span> 휴대전화 안에 저장되는 정보</h2>
+<p>아래 정보는 앱이 이용자의 휴대전화 안에 저장합니다. 개발자에게는 보내지 않습니다.</p>
+<table role="table" class="cols5"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">정보</th><th role="columnheader" scope="col">저장하는 내용</th><th role="columnheader" scope="col">쓰는 목적</th><th role="columnheader" scope="col">보관 기간</th><th role="columnheader" scope="col">지우는 방법</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">방문 기록</th><td role="cell" data-label="저장하는 내용"><span>일반 탭에서 연 페이지의 주소, 제목, 방문한 시각, 사이트 아이콘</span></td><td role="cell" data-label="쓰는 목적"><span>주소창 추천, 페이지 다시 찾기</span></td><td role="cell" data-label="보관 기간"><span>지울 때까지</span></td><td role="cell" data-label="지우는 방법"><span>메뉴 &gt; 방문 기록, 또는 설정 &gt; 인터넷 사용 기록 삭제</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">북마크와 바로가기</th><td role="cell" data-label="저장하는 내용"><span>주소, 이름</span></td><td role="cell" data-label="쓰는 목적"><span>자주 가는 페이지 열기</span></td><td role="cell" data-label="보관 기간"><span>지울 때까지</span></td><td role="cell" data-label="지우는 방법"><span>메뉴 &gt; 북마크, 홈 화면에서 바로가기를 길게 누르기</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">열어 둔 일반 탭</th><td role="cell" data-label="저장하는 내용"><span>주소, 제목</span></td><td role="cell" data-label="쓰는 목적"><span>앱을 다시 열 때 탭 복원</span></td><td role="cell" data-label="보관 기간"><span>탭을 닫을 때까지</span></td><td role="cell" data-label="지우는 방법"><span>탭 닫기</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">쿠키, 사이트 데이터, 캐시</th><td role="cell" data-label="저장하는 내용"><span>웹사이트가 휴대전화에 저장하는 정보</span></td><td role="cell" data-label="쓰는 목적"><span>로그인 유지, 페이지 빨리 열기</span></td><td role="cell" data-label="보관 기간"><span>웹사이트가 정한 기간 또는 지울 때까지</span></td><td role="cell" data-label="지우는 방법"><span>설정 &gt; 인터넷 사용 기록 삭제</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">받은 파일</th><td role="cell" data-label="저장하는 내용"><span>이용자가 저장한 영상, 음악, 사진, 그 밖의 파일</span></td><td role="cell" data-label="쓰는 목적"><span>파일 보기, 공유, 정리</span></td><td role="cell" data-label="보관 기간"><span>지울 때까지</span></td><td role="cell" data-label="지우는 방법"><span>메뉴 &gt; 다운로드</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">다운로드 목록</th><td role="cell" data-label="저장하는 내용"><span>파일 이름, 크기, 날짜, 파일 주소, 파일을 받은 페이지의 주소와 제목, 영상이나 음악을 멈춘 위치. 끝나지 않은 다운로드에는 그 사이트의 쿠키와 브라우저 정보도 함께 저장합니다.</span></td><td role="cell" data-label="쓰는 목적"><span>이어받기, 만료된 링크 다시 찾기, 멈춘 곳부터 재생</span></td><td role="cell" data-label="보관 기간"><span>목록에서 지울 때까지. 함께 저장한 쿠키와 브라우저 정보는 다운로드가 끝나면 바로 지웁니다.</span></td><td role="cell" data-label="지우는 방법"><span>메뉴 &gt; 다운로드에서 파일 삭제. ‘인터넷 사용 기록 삭제’로는 목록이 지워지지 않지만, 쿠키를 지우면 여기에 함께 저장한 쿠키도 지워집니다.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">앱 설정</th><td role="cell" data-label="저장하는 내용"><span>검색 엔진, 다크 모드, 다운로드 설정, 광고 차단을 끈 사이트 이름 등</span></td><td role="cell" data-label="쓰는 목적"><span>이용자가 고른 대로 앱 쓰기</span></td><td role="cell" data-label="보관 기간"><span>바꾸거나 앱을 지울 때까지</span></td><td role="cell" data-label="지우는 방법"><span>설정에서 바꾸기, 앱 지우기</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">비밀 모드 잠금</th><td role="cell" data-label="저장하는 내용"><span>PIN 자체가 아니라 PIN으로 계산한 확인용 값, 틀린 횟수</span></td><td role="cell" data-label="쓰는 목적"><span>비밀 탭과 비밀 폴더 잠그기</span></td><td role="cell" data-label="보관 기간"><span>잠금을 끌 때까지</span></td><td role="cell" data-label="지우는 방법"><span>설정 &gt; 비밀 탭·폴더 잠금 끄기</span></td></tr>
+</tbody></table>
+<p>탭 미리 보기 화면과 ‘사진 모아 받기’의 미리 보기 사진은 잠깐 메모리에만 두고 저장하지 않습니다. 웹사이트에 입력한 아이디와 비밀번호는 앱이 따로 저장하지 않습니다.</p>
+<h3>비밀 탭과 비밀 폴더</h3>
+<ul><li>비밀 탭에서 연 페이지는 방문 기록과 탭 목록에 저장하지 않습니다.</li><li>비밀 탭의 쿠키, 사이트 데이터, 캐시는 일반 탭과 따로 두고, 비밀 탭을 모두 닫으면 지웁니다. 앱이 갑자기 꺼졌다면 다음에 앱을 열 때 지웁니다.</li><li>휴대전화의 Android System WebView가 오래된 버전이면 비밀 탭이 일반 탭과 쿠키를 함께 쓸 수 있고, 비밀 탭을 닫아도 쿠키가 남습니다. 이런 휴대전화에서는 앱이 비밀 탭 첫 화면에서 알려 드립니다.</li><li>비밀 탭에서 받은 파일은 비밀 폴더에 저장합니다. 비밀 폴더는 갤러리와 다른 앱이 볼 수 없는 공간입니다.</li><li>비밀 폴더의 목록에도 파일을 받은 페이지의 주소가 남고, 끝나지 않은 다운로드에는 이어받는 데 필요한 그 사이트의 쿠키가 남습니다. 쿠키는 다운로드가 끝나면 지우고, 파일을 삭제하면 모두 함께 지웁니다.</li><li>비밀 탭을 써도 방문한 웹사이트나 통신사, 회사·학교의 네트워크 관리자는 이용자가 접속한 사실을 알 수 있습니다.</li></ul>
+<h3>앱을 지우거나 휴대전화를 바꿀 때</h3>
+<ul><li>앱을 지우면 앱 안에 저장된 정보가 모두 지워집니다.</li><li>‘갤러리에 자동 저장’이 켜져 있으면(처음에는 켜져 있습니다) 받은 파일은 휴대전화의 Movies, Music, Pictures, Download 폴더 안에 있는 Shark 폴더에 저장됩니다. 이 파일은 앱을 지워도 남으며, 이용자가 사진이나 파일 접근을 허용한 다른 앱도 볼 수 있습니다. 비밀 폴더의 파일은 여기에 저장하지 않습니다.</li><li>앱은 저장한 정보를 클라우드에 백업하지 않습니다. 다만 새 휴대전화로 바꾸면서 이용자가 기기 간 데이터 이전을 하면(Android 12 이상) 이 정보가 새 휴대전화로 옮겨질 수 있습니다.</li></ul>
+</section>
+<section id="ko-3" aria-labelledby="ko-3-h">
+<h2 id="ko-3-h"><span class="num">3.</span> 앱 밖으로 전달되는 정보</h2>
+<p>앱은 웹 브라우저이므로 페이지를 열거나 파일을 받을 때 다른 서버와 통신합니다. 개발자에게 전달되는 정보는 없습니다.</p>
+<table role="table" class="cols3"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">언제</th><th role="columnheader" scope="col">어디로</th><th role="columnheader" scope="col">무엇이 전달되나</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">웹페이지를 열 때 (앱을 다시 열어 마지막 탭이 복원될 때도 포함)</th><td role="cell" data-label="어디로"><span>그 웹사이트와, 그 페이지가 함께 불러오는 다른 회사의 서버</span></td><td role="cell" data-label="무엇이 전달되나"><span>다른 브라우저와 마찬가지로 IP 주소, 브라우저 정보(브라우저 종류, Android 버전, 휴대전화 기종 등), 그 사이트의 쿠키, 이용자가 입력하거나 올린 내용</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">주소창에서 검색할 때</th><td role="cell" data-label="어디로"><span>설정에서 고른 검색 엔진 (Google, NAVER, Daum, Bing, DuckDuckGo 중 하나)</span></td><td role="cell" data-label="무엇이 전달되나"><span>검색어와 위의 정보. 글자를 입력하는 동안에는 보내지 않고, 검색을 눌렀을 때만 보냅니다. 입력 중에 보이는 추천은 휴대전화 안의 방문 기록과 북마크에서 찾습니다.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">페이지에서 영상이나 음악을 찾았을 때</th><td role="cell" data-label="어디로"><span>그 영상이나 음악이 있는 서버</span></td><td role="cell" data-label="무엇이 전달되나"><span>화질과 크기를 알아보려고 앱이 스스로 짧은 요청을 보냅니다. 영상 목록을 열면, 그림이 없는 영상의 한 장면을 보여 주려고 파일의 일부를 더 받기도 합니다. IP 주소, 브라우저 정보, 보고 있는 페이지의 주소, 그 서버의 쿠키가 전달됩니다. 비밀 탭에서도 같으며, 이때는 비밀 탭의 쿠키를 씁니다.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">파일을 받거나, 라이브 방송을 녹화하거나, ‘사진 모아 받기’를 열 때</th><td role="cell" data-label="어디로"><span>파일이나 사진이 있는 서버</span></td><td role="cell" data-label="무엇이 전달되나"><span>바로 위와 같습니다. Wi-Fi를 기다리던 파일은 앱을 닫아 두어도 Wi-Fi에 연결되면 받기 시작합니다.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">받던 영상의 링크가 만료됐을 때</th><td role="cell" data-label="어디로"><span>그 영상을 받았던 웹사이트</span></td><td role="cell" data-label="무엇이 전달되나"><span>앱이 그 페이지를 다시 엽니다. 자세한 내용은 아래에 있습니다.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">웹사이트가 카메라, 마이크, 위치를 요청하고 이용자가 허용했을 때</th><td role="cell" data-label="어디로"><span>그 웹사이트</span></td><td role="cell" data-label="무엇이 전달되나"><span>카메라 영상, 마이크 소리, 위치</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">웹사이트가 ‘보호된 콘텐츠 재생’을 요청하고 이용자가 허용했을 때</th><td role="cell" data-label="어디로"><span>그 웹사이트</span></td><td role="cell" data-label="무엇이 전달되나"><span>보호된(DRM) 영상을 볼 권한이 있는지 확인하는 정보. 휴대전화를 구별하는 값이 들어 있을 수 있습니다.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">‘QR로 보내기’를 쓸 때</th><td role="cell" data-label="어디로"><span>QR 코드를 찍거나 코드를 입력한 기기</span></td><td role="cell" data-label="무엇이 전달되나"><span>이용자가 고른 파일과 그 이름, 작은 미리 보기 그림 (4번)</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">공유하거나, 다른 앱으로 열거나, 페이지의 링크로 다른 앱이 열릴 때</th><td role="cell" data-label="어디로"><span>그 앱</span></td><td role="cell" data-label="무엇이 전달되나"><span>이용자가 고른 파일이나 주소, 링크에 담긴 내용</span></td></tr>
+</tbody></table>
+<p>웹사이트와 검색 엔진이 받은 정보는 그 회사의 개인정보처리방침에 따라 처리됩니다. 광고·추적기 차단 목록은 앱 안에 들어 있어서, 차단할지 확인하려고 방문한 주소를 밖으로 보내지 않습니다.</p>
+<h3>만료된 링크를 다시 찾을 때</h3>
+<p>영상 링크는 시간이 지나면 막히는 경우가 많습니다. 받던 영상의 링크가 만료되면 앱은 그 영상을 받았던 페이지를 화면에 보이지 않게 다시 열어 새 링크를 찾습니다.</p>
+<ul><li>일반 탭과 같은 쿠키를 쓰므로, 그 웹사이트에 로그인해 두었다면 로그인한 상태로 열립니다.</li><li>새 링크를 얻기 위해 앱이 페이지의 재생 버튼을 대신 누릅니다. 소리와 사진은 끕니다.</li><li>페이지는 보통 1분 안에, 길어도 2분쯤이면 닫습니다. 필요하면 여러 번 엽니다. 방문 기록에는 남기지 않습니다.</li><li>페이지가 카메라, 마이크, 위치, 파일을 요청하면 모두 거절합니다.</li><li>Wi-Fi를 기다리는 영상은 앱을 닫아 둔 동안에도 이렇게 할 수 있습니다.</li><li>비밀 탭에서 받은 영상은 이렇게 하지 않습니다.</li></ul>
+<p>원하지 않으면 끝나지 않은 다운로드를 목록에서 삭제하세요. 그러면 페이지를 다시 열지 않습니다.</p>
+<h3>웹페이지를 표시하는 Google의 구성 요소</h3>
+<p>앱은 휴대전화에 들어 있는 Android System WebView로 웹페이지를 표시합니다. 이 구성 요소는 Google이 만들며, 위험한 사이트를 막는 Google 세이프 브라우징을 씁니다. 그래서 사이트가 위험한지 확인하는 데 필요한 정보가 Google로 전달될 수 있습니다. 앱은 이 구성 요소가 사용 통계를 Google에 보내지 않도록 꺼 두었습니다. 개발자는 이 정보를 받지 않습니다. 자세한 내용은 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>에서 확인할 수 있습니다.</p>
+</section>
+<section id="ko-4" aria-labelledby="ko-4-h">
+<h2 id="ko-4-h"><span class="num">4.</span> QR로 파일을 보낼 때</h2>
+<p>‘QR로 보내기’는 받은 파일을 가까이 있는 휴대전화나 PC로 보내는 기능입니다. 이용자가 파일을 고르고 ‘QR로 보내기’를 눌렀을 때만 작동합니다.</p>
+<ul><li>파일은 개발자나 다른 회사의 서버에 올라가지 않고, 이용자의 휴대전화에서 받는 기기로 바로 갑니다. 휴대전화가 연결된 Wi-Fi나 내 핫스팟의 주소로만 열립니다.</li><li>QR 코드를 찍은 기기, 또는 화면에 보이는 주소와 여섯 자리 코드를 입력한 기기만 파일을 받을 수 있습니다. 받는 기기는 이용자가 고른 파일만 볼 수 있고, 이용자의 휴대전화로 무엇을 보낼 수는 없습니다.</li><li>코드를 다섯 번 틀린 기기는 30초 동안 코드를 다시 입력할 수 없습니다.</li><li>‘그만 보내기’를 누르면 바로 끝나고, 10분 동안 아무도 쓰지 않으면 저절로 끝납니다.</li><li>몇 대가 받는지 세기 위해 받는 기기의 네트워크 주소를 잠깐 메모리에 두고, 보내기가 끝나면 지웁니다.</li></ul>
+<p class="care"><strong>주의할 점:</strong> 이 전송은 암호화되지 않습니다. 같은 Wi-Fi에 있는 다른 사람이 내용을 엿볼 가능성이 있으므로, 중요한 파일은 카페 같은 공용 Wi-Fi 대신 집 Wi-Fi나 내 핫스팟에서 보내세요. QR 코드나 그 안의 주소를 아는 사람은 보내기가 끝날 때까지 파일을 받을 수 있으니, QR 화면을 다른 사람에게 보내지 마세요.</p>
+</section>
+<section id="ko-5" aria-labelledby="ko-5-h">
+<h2 id="ko-5-h"><span class="num">5.</span> 앱 접근권한</h2>
+<p>꼭 허용해야 하는 권한(필수 접근권한)은 없습니다. 아래 권한은 모두 선택이며, 허용하지 않아도 앱을 쓸 수 있습니다.</p>
+<table role="table" class="cols3"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">권한 (선택)</th><th role="columnheader" scope="col">쓰는 때와 이유</th><th role="columnheader" scope="col">허용하지 않으면</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">알림</th><td role="cell" data-label="쓰는 때와 이유"><span>다운로드, 파일 보내기, 재생이 어떻게 되고 있는지 보여 주고, 알림에서 멈출 수 있게 하기 위해</span></td><td role="cell" data-label="허용하지 않으면"><span>알림이 보이지 않을 수 있습니다.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">카메라</th><td role="cell" data-label="쓰는 때와 이유"><span>화상 회의처럼 웹사이트가 카메라를 요청하고 이용자가 허용했을 때</span></td><td role="cell" data-label="허용하지 않으면"><span>그 웹사이트의 카메라 기능을 쓸 수 없습니다.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">마이크</th><td role="cell" data-label="쓰는 때와 이유"><span>화상 회의처럼 웹사이트가 마이크를 요청하고 이용자가 허용했을 때</span></td><td role="cell" data-label="허용하지 않으면"><span>그 웹사이트의 마이크 기능을 쓸 수 없습니다.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">위치 (정확한 위치, 대략적인 위치)</th><td role="cell" data-label="쓰는 때와 이유"><span>지도처럼 웹사이트가 위치를 요청하고 이용자가 그 사이트에 허용했을 때만. 비밀 탭에서는 항상 거절합니다.</span></td><td role="cell" data-label="허용하지 않으면"><span>그 웹사이트의 위치 기능을 쓸 수 없습니다.</span></td></tr>
+</tbody></table>
+<p>함께 알아 두실 내용입니다.</p>
+<ul><li>웹사이트가 요청할 때마다 어느 사이트가 무엇을 요청하는지 보여 드리고 다시 묻습니다. 앱은 카메라, 마이크, 위치를 스스로 쓰지 않고, 그 내용을 저장하거나 개발자에게 보내지 않습니다.</li><li>위치는 요청한 웹사이트에만 전달하고, 앱이 화면에 없을 때(백그라운드)는 전달하지 않습니다.</li><li>허용한 권한은 휴대전화 설정 &gt; 애플리케이션(앱) &gt; 샤크 &gt; 권한에서 언제든지 거둘 수 있습니다.</li><li>지문은 이용자가 ‘지문으로 잠금 해제’를 켰을 때만 씁니다. 지문은 휴대전화가 확인하고, 앱은 맞는지 틀리는지만 전달받습니다. 앱은 지문 정보를 볼 수 없습니다.</li></ul>
+</section>
+<section id="ko-6" aria-labelledby="ko-6-h">
+<h2 id="ko-6-h"><span class="num">6.</span> 정보를 지우는 방법과 파기</h2>
+<p>휴대전화 안의 정보는 이용자가 지울 때까지 남아 있습니다. 개발자는 이 정보를 가지고 있지 않아서 대신 지워 드릴 수 없습니다. 다음과 같이 직접 지울 수 있습니다.</p>
+<ul><li>방문 기록, 쿠키, 캐시: 메뉴 &gt; 설정 &gt; 인터넷 사용 기록 삭제에서 지울 항목을 고르고 ‘삭제’를 누릅니다.</li><li>받은 파일과 다운로드 목록: 메뉴 &gt; 다운로드에서 ‘선택’을 누르고 파일을 골라 삭제합니다. 비밀 폴더의 파일은 메뉴 &gt; 비밀 폴더에서 같은 방법으로 삭제합니다.</li><li>북마크: 메뉴 &gt; 북마크에서 삭제합니다.</li><li>전부: 휴대전화에서 앱을 지웁니다. 갤러리에 저장한 파일은 남으므로 갤러리나 파일 앱에서 따로 지웁니다.</li></ul>
+<p>이메일로 받은 문의 내용은 처리가 끝나 필요 없어지면 메일함에서 되살릴 수 없게 지웁니다.</p>
+</section>
+<section id="ko-7" aria-labelledby="ko-7-h">
+<h2 id="ko-7-h"><span class="num">7.</span> 정보를 안전하게 지키는 방법</h2>
+<ul><li><strong>저장:</strong> 앱이 저장하는 정보는 Android가 다른 앱의 접근을 막는 앱 전용 공간에 둡니다. 갤러리에 저장한 파일은 예외입니다.</li><li><strong>잠금:</strong> 비밀 탭과 비밀 폴더를 PIN이나 지문으로 잠글 수 있습니다. PIN을 다섯 번 틀리면 그다음부터는 30초를 기다려야 다시 입력할 수 있습니다.</li><li><strong>화면:</strong> 비밀 탭과 비밀 폴더의 화면은 캡처할 수 없고, 최근 앱 화면에도 보이지 않습니다.</li><li><strong>통신:</strong> HTTPS를 쓰는 웹사이트와는 암호화해서 통신합니다. 보안 인증서가 올바르지 않은 사이트는 열지 않습니다. 일반 탭에서 암호화하지 않는(HTTP) 사이트를 열면 주소창에 경고 표시를 합니다. 파일을 받을 때 쿠키는 그 쿠키를 만든 사이트로만 보냅니다.</li><li><strong>한계:</strong> 앱이 비밀 폴더의 파일을 따로 암호화하지는 않습니다. 휴대전화의 화면 잠금을 함께 쓰는 것이 안전합니다.</li><li><strong>문의 메일:</strong> 문의에 답하는 데 필요한 사람만 볼 수 있게 관리합니다.</li></ul>
+</section>
+<section id="ko-8" aria-labelledby="ko-8-h">
+<h2 id="ko-8-h"><span class="num">8.</span> 쿠키</h2>
+<p>쿠키는 웹사이트가 휴대전화에 저장하는 작은 정보이며, 로그인 상태를 기억하는 데 주로 쓰입니다. 개발자는 쿠키로 이용자의 정보를 모으지 않고, 맞춤형 광고도 하지 않습니다.</p>
+<ul><li>일반 탭에서는 방문한 사이트와 그 페이지에 들어 있는 다른 사이트가 쿠키를 저장할 수 있습니다. 비밀 탭에서는 다른 사이트의 쿠키를 막습니다.</li><li>쿠키를 지우려면 설정 &gt; 인터넷 사용 기록 삭제에서 ‘쿠키 및 사이트 데이터’를 고릅니다. 그러면 웹사이트에서 로그아웃됩니다.</li><li>쿠키를 남기고 싶지 않으면 비밀 탭을 쓰고, 다 쓴 다음 비밀 탭을 모두 닫으세요.</li></ul>
+</section>
+<section id="ko-9" aria-labelledby="ko-9-h">
+<h2 id="ko-9-h"><span class="num">9.</span> 제3자 제공, 처리 위탁, 국외 이전</h2>
+<p>개발자는 앱에서 다루는 이용자의 정보를 제3자에게 제공하거나 팔지 않습니다. 3번에 적은 정보는 휴대전화에서 그 웹사이트 등으로 바로 전달되고 개발자를 거치지 않습니다. 개발자는 이용자의 정보로 자동화된 결정을 하지 않습니다.</p>
+<p>문의 메일은 구글의 이메일 서비스(Gmail)로 받습니다. 그래서 이용자가 메일을 보내면 그 내용이 다음과 같이 국외에 보관됩니다.</p>
+<ul><li><strong>이전받는 회사:</strong> Google LLC (googlekrsupport@google.com)</li><li><strong>맡기는 일:</strong> 문의 메일을 받고 보관하기</li><li><strong>이전하는 정보:</strong> 이메일 주소, 이용자가 메일에 적거나 첨부한 내용</li><li><strong>이전하는 나라:</strong> 미국 등 구글의 데이터 센터가 있는 나라</li><li><strong>시기와 방법:</strong> 이용자가 메일을 보낼 때 인터넷으로 전송</li><li><strong>보관 기간:</strong> 문의 처리가 끝나 개발자가 메일을 지울 때까지</li><li><strong>거부하는 방법:</strong> 메일을 보내지 않으면 이전되지 않습니다. 이때는 이메일로 답을 받을 수 없습니다.</li></ul>
+<p>이 밖에는 다른 회사에 처리를 맡기거나 국외로 이전하지 않습니다.</p>
+</section>
+<section id="ko-10" aria-labelledby="ko-10-h">
+<h2 id="ko-10-h"><span class="num">10.</span> 이용자와 법정대리인의 권리</h2>
+<p>이용자는 개발자가 처리하는 자신의 개인정보(이메일 문의 내용)를 보여 달라고 하거나, 고치거나 지우거나 처리를 멈춰 달라고 요구할 수 있습니다. 12번의 이메일로 요청하면 본인인지 확인한 뒤 법이 정한 기간 안에 처리하고 결과를 알려 드립니다. 만 14세 미만 아동의 권리는 법정대리인이 행사할 수 있고, 이용자가 위임한 사람도 대신 요청할 수 있습니다.</p>
+<p>휴대전화 안의 정보는 이용자가 앱에서 직접 보고, 고치고, 지울 수 있습니다.</p>
+</section>
+<section id="ko-11" aria-labelledby="ko-11-h">
+<h2 id="ko-11-h"><span class="num">11.</span> 어린이의 개인정보</h2>
+<p>앱은 성인을 대상으로 만들었으며 어린이를 위한 앱이 아닙니다. 개발자는 만 14세 미만 아동의 개인정보를 수집하지 않습니다.</p>
+</section>
+<section id="ko-12" aria-labelledby="ko-12-h">
+<h2 id="ko-12-h"><span class="num">12.</span> 개인정보 보호책임자와 문의처</h2>
+<p>개인정보에 관한 질문, 요청, 불만은 아래로 보내 주세요.</p>
+<ul><li>개발자: 샤크 브라우저(Shark Browser)</li><li>개인정보 보호책임자: 백승찬</li><li>이메일: sharkbrowserapp@gmail.com</li></ul>
+</section>
+<section id="ko-13" aria-labelledby="ko-13-h">
+<h2 id="ko-13-h"><span class="num">13.</span> 도움받을 수 있는 기관</h2>
+<p>개인정보가 침해됐다고 생각하면 아래 기관에 상담이나 신고를 할 수 있습니다.</p>
+<ul><li>개인정보분쟁조정위원회: 1833-6972, <a href="https://www.kopico.go.kr" rel="noopener">www.kopico.go.kr</a></li><li>개인정보침해신고센터: 118, <a href="https://privacy.kisa.or.kr" rel="noopener">privacy.kisa.or.kr</a></li><li>대검찰청: 1301, <a href="https://www.spo.go.kr" rel="noopener">www.spo.go.kr</a></li><li>경찰청: 182, <a href="https://ecrm.cyber.go.kr" rel="noopener">ecrm.cyber.go.kr</a></li></ul>
+</section>
+<section id="ko-14" aria-labelledby="ko-14-h">
+<h2 id="ko-14-h"><span class="num">14.</span> 방침이 바뀔 때</h2>
+<p>이 방침은 웹페이지와 앱의 설정 &gt; 정보 &gt; 개인정보처리방침에서 볼 수 있습니다. 웹페이지 주소는 Google Play의 샤크 브라우저 페이지에 있습니다.</p>
+<p>방침을 바꾸면 시행하기 7일 전부터 그 웹페이지에서 무엇이 달라지는지 알려 드립니다. 바뀌기 전의 방침도 그곳에서 볼 수 있게 합니다. 앱 안의 방침은 앱을 업데이트하면 새 방침으로 바뀝니다.</p>
+</section>
+<p class="other"><a href="#ko">맨 위로</a></p>
+</article>
+<article id="en" lang="en">
+<h1>Shark Browser privacy policy</h1>
+<p><a href="#ko" lang="ko" hreflang="ko">한국어로 보기</a></p>
+<dl class="facts">
+<div><dt>App</dt><dd>Shark Browser (샤크 브라우저; shown as “Shark” or “샤크” on the phone)</dd></div>
+<div><dt>Developer</dt><dd>Shark Browser</dd></div>
+<div><dt>Effective date</dt><dd>December 23, 2026</dd></div>
+</dl>
+<p>The developer respects the privacy of everyone who uses the app and follows the Personal Information Protection Act of the Republic of Korea. This policy explains which information the app handles, where it is kept, where it is sent and how to delete it.</p>
+<section class="glance" aria-labelledby="en-glance">
+<h2 id="en-glance">At a glance</h2>
+<ul><li><strong>The developer does not collect information about you.</strong> There is no sign-up and no server that receives user information.</li><li><strong>The app contains no advertising, analytics or crash-reporting tools.</strong></li><li><strong>Your history, bookmarks and download list are stored on your phone only.</strong> You can delete them at any time.</li><li><strong>The app connects to the websites you open, the search engine you chose and the servers that hold the files you download.</strong> Section 3 explains what is sent.</li><li><strong>The camera, the microphone and the location are used only by a website that asks for them, and only if you allow it.</strong></li></ul>
+</section>
+<details class="toc"><summary>Contents</summary><ol><li><a href="#en-1">Personal information the developer processes</a></li><li><a href="#en-2">Information stored on your phone</a></li><li><a href="#en-3">Information that leaves the app</a></li><li><a href="#en-4">Sending files by QR</a></li><li><a href="#en-5">App permissions</a></li><li><a href="#en-6">Deleting information</a></li><li><a href="#en-7">How information is protected</a></li><li><a href="#en-8">Cookies</a></li><li><a href="#en-9">Sharing, processing by others, transfers abroad</a></li><li><a href="#en-10">Your rights</a></li><li><a href="#en-11">Children</a></li><li><a href="#en-12">Contact</a></li><li><a href="#en-13">Where to get help in Korea</a></li><li><a href="#en-14">Changes to this policy</a></li></ol></details>
+<section id="en-1" aria-labelledby="en-1-h">
+<h2 id="en-1-h"><span class="num">1.</span> Personal information the developer processes</h2>
+<p>The developer does not collect personal information through the app. The information the app handles is either stored on your phone only (section 2) or sent directly from your phone to the websites you open and the servers that hold your files (section 3). None of it reaches the developer.</p>
+<p>Only if you write to us by email do we process the following:</p>
+<table role="table" class="cols4"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Purpose</th><th role="columnheader" scope="col">Information</th><th role="columnheader" scope="col">Legal basis</th><th role="columnheader" scope="col">Kept for</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Answering your question and solving the problem</th><td role="cell" data-label="Information"><span>Your email address and whatever you write or attach</span></td><td role="cell" data-label="Legal basis"><span>Personal Information Protection Act, Article 15(1)4 (needed to do what you asked for)</span></td><td role="cell" data-label="Kept for"><span>Until your request has been dealt with</span></td></tr>
+</tbody></table>
+<p>We delete the email without delay once it is no longer needed. If another law requires us to keep it, we keep it separately for that period.</p>
+</section>
+<section id="en-2" aria-labelledby="en-2-h">
+<h2 id="en-2-h"><span class="num">2.</span> Information stored on your phone</h2>
+<p>The app stores the following on your phone. It does not send it to the developer.</p>
+<table role="table" class="cols5"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Information</th><th role="columnheader" scope="col">What is stored</th><th role="columnheader" scope="col">Purpose</th><th role="columnheader" scope="col">Kept for</th><th role="columnheader" scope="col">How to delete</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Browsing history</th><td role="cell" data-label="What is stored"><span>Address, title, time of visit and site icon of pages opened in normal tabs</span></td><td role="cell" data-label="Purpose"><span>Suggestions in the address bar, finding pages again</span></td><td role="cell" data-label="Kept for"><span>Until you delete it</span></td><td role="cell" data-label="How to delete"><span>Menu &gt; History, or Settings &gt; Clear browsing data</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Bookmarks and shortcuts</th><td role="cell" data-label="What is stored"><span>Address, name</span></td><td role="cell" data-label="Purpose"><span>Opening pages you visit often</span></td><td role="cell" data-label="Kept for"><span>Until you delete them</span></td><td role="cell" data-label="How to delete"><span>Menu &gt; Bookmarks; press and hold a shortcut on the home screen</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Open normal tabs</th><td role="cell" data-label="What is stored"><span>Address, title</span></td><td role="cell" data-label="Purpose"><span>Bringing your tabs back when you open the app again</span></td><td role="cell" data-label="Kept for"><span>Until you close the tab</span></td><td role="cell" data-label="How to delete"><span>Close the tab</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Cookies, site data, cache</th><td role="cell" data-label="What is stored"><span>Information that websites store on your phone</span></td><td role="cell" data-label="Purpose"><span>Keeping you signed in, opening pages faster</span></td><td role="cell" data-label="Kept for"><span>For the time set by the website, or until you delete them</span></td><td role="cell" data-label="How to delete"><span>Settings &gt; Clear browsing data</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Downloaded files</th><td role="cell" data-label="What is stored"><span>Videos, music, photos and other files you saved</span></td><td role="cell" data-label="Purpose"><span>Viewing, sharing and organising your files</span></td><td role="cell" data-label="Kept for"><span>Until you delete them</span></td><td role="cell" data-label="How to delete"><span>Menu &gt; Downloads</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Download list</th><td role="cell" data-label="What is stored"><span>File name, size, dates, address of the file, address and title of the page it came from, and where you stopped watching or listening. For unfinished downloads also that site’s cookies and browser information.</span></td><td role="cell" data-label="Purpose"><span>Resuming downloads, finding a new link when one has expired, resuming playback</span></td><td role="cell" data-label="Kept for"><span>Until you delete the entry. The cookies and browser information are deleted as soon as the download is finished.</span></td><td role="cell" data-label="How to delete"><span>Delete the file in Menu &gt; Downloads. “Clear browsing data” does not delete this list, but clearing cookies also deletes the cookies kept here.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">App settings</th><td role="cell" data-label="What is stored"><span>Search engine, dark mode, download settings, names of sites where ad blocking is off, and so on</span></td><td role="cell" data-label="Purpose"><span>Using the app the way you set it up</span></td><td role="cell" data-label="Kept for"><span>Until you change them or uninstall the app</span></td><td role="cell" data-label="How to delete"><span>Change them in Settings, or uninstall the app</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Private mode lock</th><td role="cell" data-label="What is stored"><span>Not the PIN itself but a check value calculated from it, and the number of wrong tries</span></td><td role="cell" data-label="Purpose"><span>Locking private tabs and the private folder</span></td><td role="cell" data-label="Kept for"><span>Until you turn the lock off</span></td><td role="cell" data-label="How to delete"><span>Settings &gt; turn off “Lock private tabs and folder”</span></td></tr>
+</tbody></table>
+<p>Previews of tabs and the previews in “Save photos of this page” are only held in memory for a short time and are not stored. The app does not store the user names and passwords you type into websites.</p>
+<h3>Private tabs and the private folder</h3>
+<ul><li>Pages opened in private tabs are not added to the history or to the saved list of tabs.</li><li>Cookies, site data and the cache of private tabs are kept apart from normal tabs and are deleted when you close all private tabs. If the app was closed unexpectedly, they are deleted the next time you open it.</li><li>If your phone has an old version of Android System WebView, private tabs may share cookies with normal tabs, and the cookies stay after you close the private tabs. On such phones the app tells you so on the first page of a private tab.</li><li>Files downloaded in private tabs go to the private folder. Your gallery and other apps can’t see this folder.</li><li>The list of the private folder also keeps the address of the page a file came from, and unfinished downloads keep the cookies of that site that are needed to resume them. The cookies are deleted when the download is finished. Deleting the file deletes all of this.</li><li>Even with private tabs, the websites you visit, your mobile or internet provider and the network administrator at work or school can see that you connected.</li></ul>
+<h3>Uninstalling the app or changing phones</h3>
+<ul><li>Uninstalling the app deletes everything stored inside the app.</li><li>If “Save to gallery automatically” is on (it is on at first), downloaded files are saved in the Shark folder inside Movies, Music, Pictures or Download on your phone. These files stay after you uninstall the app, and other apps that you gave access to your photos or files can see them. Files in the private folder are not saved there.</li><li>The app does not back up its information to the cloud. If you transfer data directly from your old phone to a new one (Android 12 or later), this information may be moved to the new phone.</li></ul>
+</section>
+<section id="en-3" aria-labelledby="en-3-h">
+<h2 id="en-3-h"><span class="num">3.</span> Information that leaves the app</h2>
+<p>The app is a web browser, so it talks to other servers when it opens pages or downloads files. Nothing is sent to the developer.</p>
+<table role="table" class="cols3"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">When</th><th role="columnheader" scope="col">Where to</th><th role="columnheader" scope="col">What is sent</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">When you open a web page (also when your last tab comes back as you open the app)</th><td role="cell" data-label="Where to"><span>That website, and servers of other companies that the page itself loads from</span></td><td role="cell" data-label="What is sent"><span>As in any browser: your IP address, browser information (type of browser, Android version, phone model and so on), that site’s cookies, and what you type or upload</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">When you search from the address bar</th><td role="cell" data-label="Where to"><span>The search engine chosen in Settings (Google, NAVER, Daum, Bing or DuckDuckGo)</span></td><td role="cell" data-label="What is sent"><span>Your search words and the information above. Nothing is sent while you type, only when you start the search. Suggestions shown while you type come from the history and bookmarks on your phone.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">When the app finds a video or audio on a page</th><td role="cell" data-label="Where to"><span>The server that holds it</span></td><td role="cell" data-label="What is sent"><span>The app itself sends a short request to find out the quality and size. When you open the list of videos, it may also load a small part of a video that has no picture, to show a scene from it. Your IP address, browser information, the address of the page you are on and the cookies of that server are sent. This also happens in private tabs, with the cookies of the private tabs.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">When you download a file, record a live stream or open “Save photos of this page”</th><td role="cell" data-label="Where to"><span>The server that holds the file or the photos</span></td><td role="cell" data-label="What is sent"><span>The same information as directly above. Files that were waiting for Wi-Fi start downloading when the phone is on Wi-Fi, even if the app is closed.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">When the link of a video you were downloading has expired</th><td role="cell" data-label="Where to"><span>The website you were downloading it from</span></td><td role="cell" data-label="What is sent"><span>The app opens the page again. See below for details.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">When a website asks for the camera, the microphone or the location and you allow it</th><td role="cell" data-label="Where to"><span>That website</span></td><td role="cell" data-label="What is sent"><span>Camera picture, sound from the microphone, location</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">When a website asks to play protected content and you allow it</th><td role="cell" data-label="Where to"><span>That website</span></td><td role="cell" data-label="What is sent"><span>Information used to check whether you may watch the protected (DRM) video. It can contain a value that identifies the phone.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">When you use “Send by QR”</th><td role="cell" data-label="Where to"><span>The device that scanned the QR code or entered the code</span></td><td role="cell" data-label="What is sent"><span>The files you chose, their names and small preview pictures (section 4)</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">When you share something, open it with another app, or a link on a page opens another app</th><td role="cell" data-label="Where to"><span>That app</span></td><td role="cell" data-label="What is sent"><span>The file or address you chose, or what the link contains</span></td></tr>
+</tbody></table>
+<p>What websites and search engines receive is handled under their own privacy policies. The list for blocking ads and trackers is part of the app, so no address you visit is sent anywhere to check it.</p>
+<h3>Finding a new link when one has expired</h3>
+<p>Links to videos often stop working after some time. If the link of a video you were downloading has expired, the app opens the page you got it from again, without showing it, to find the new link.</p>
+<ul><li>It uses the same cookies as your normal tabs. If you are signed in to that website, the page opens signed in.</li><li>To get the new link, the app presses the page’s play button for you. Sound and pictures are off.</li><li>The page is usually closed within a minute, and after about two minutes at the latest. If needed, it is opened more than once. It is not added to your history.</li><li>If the page asks for the camera, the microphone, the location or a file, the app refuses.</li><li>For videos that are waiting for Wi-Fi, this can also happen while the app is closed.</li><li>It is never done for videos downloaded in private tabs.</li></ul>
+<p>If you don’t want this, delete the unfinished download from the list. The page is then not opened again.</p>
+<h3>The Google component that shows web pages</h3>
+<p>The app shows web pages with Android System WebView, which is part of your phone. It is made by Google and uses Google Safe Browsing to block dangerous sites. Information needed to check whether a site is dangerous may therefore be sent to Google. The app has switched off the usage statistics this component would otherwise send to Google. The developer does not receive this information. See <a href="https://policies.google.com/privacy" rel="noopener">Google’s Privacy Policy</a> for details.</p>
+</section>
+<section id="en-4" aria-labelledby="en-4-h">
+<h2 id="en-4-h"><span class="num">4.</span> Sending files by QR</h2>
+<p>“Send by QR” sends downloaded files to a phone or computer nearby. It only works when you have chosen files and tapped “Send by QR”.</p>
+<ul><li>The files are not uploaded to a server of the developer or of any other company. They go directly from your phone to the receiving device. They can only be opened at your phone’s address in the Wi-Fi it is connected to or in its own hotspot.</li><li>Only a device that scanned the QR code, or on which someone typed the address and the six-digit code shown on your screen, can get the files. It sees only the files you chose and can’t send anything to your phone.</li><li>A device that has entered five wrong codes has to wait 30 seconds before it can try again.</li><li>Sending ends at once when you tap “Stop sending”, and by itself when nobody has used it for 10 minutes.</li><li>To count the receiving devices, the app holds their network addresses in memory for a short time and removes them when the sending ends.</li></ul>
+<p class="care"><strong>Please note:</strong> This transfer is not encrypted. Someone else in the same Wi-Fi could look at what is sent, so send important files over your home Wi-Fi or your own hotspot rather than a public Wi-Fi such as in a café. Anyone who knows the QR code or the address in it can get the files until the sending ends, so don’t pass the QR screen on to others.</p>
+</section>
+<section id="en-5" aria-labelledby="en-5-h">
+<h2 id="en-5-h"><span class="num">5.</span> App permissions</h2>
+<p>There are no permissions you have to give. All of the following are optional, and you can use the app without them.</p>
+<table role="table" class="cols3"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Permission (optional)</th><th role="columnheader" scope="col">When and why it is used</th><th role="columnheader" scope="col">If you don’t allow it</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Notifications</th><td role="cell" data-label="When and why it is used"><span>To show how downloads, file transfers and playback are going, and to let you stop them from the notification</span></td><td role="cell" data-label="If you don’t allow it"><span>You may not see notifications.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Camera</th><td role="cell" data-label="When and why it is used"><span>When a website asks for the camera, for example for a video call, and you allow it</span></td><td role="cell" data-label="If you don’t allow it"><span>The camera features of that website don’t work.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Microphone</th><td role="cell" data-label="When and why it is used"><span>When a website asks for the microphone, for example for a video call, and you allow it</span></td><td role="cell" data-label="If you don’t allow it"><span>The microphone features of that website don’t work.</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Location (precise, approximate)</th><td role="cell" data-label="When and why it is used"><span>Only when a website asks for your location, for example a map, and you allow it for that site. In private tabs it is always refused.</span></td><td role="cell" data-label="If you don’t allow it"><span>The location features of that website don’t work.</span></td></tr>
+</tbody></table>
+<p>Good to know:</p>
+<ul><li>Every time a website asks, the app shows which site wants what and asks you again. The app does not use the camera, the microphone or the location by itself, and it does not store their content or send it to the developer.</li><li>Your location is sent only to the website that asked for it, and not while the app is off the screen (in the background).</li><li>You can take back a permission at any time in your phone’s settings under Apps &gt; Shark &gt; Permissions.</li><li>Your fingerprint is used only if you turned on “Unlock with fingerprint”. Your phone checks it and only tells the app whether it matched. The app can’t see fingerprint data.</li></ul>
+</section>
+<section id="en-6" aria-labelledby="en-6-h">
+<h2 id="en-6-h"><span class="num">6.</span> Deleting information</h2>
+<p>Information on your phone stays there until you delete it. The developer does not have it and can’t delete it for you. You can delete it yourself:</p>
+<ul><li>History, cookies, cache: go to Menu &gt; Settings &gt; Clear browsing data, choose what to delete and tap “Delete”.</li><li>Downloaded files and the download list: go to Menu &gt; Downloads, tap “Select”, choose the files and delete them. Files in the private folder are deleted the same way in Menu &gt; Private folder.</li><li>Bookmarks: delete them in Menu &gt; Bookmarks.</li><li>Everything: uninstall the app. Files saved to the gallery stay; delete them in your gallery or file app.</li></ul>
+<p>Once an email enquiry has been dealt with and is no longer needed, we delete it from our mailbox so that it can’t be restored.</p>
+</section>
+<section id="en-7" aria-labelledby="en-7-h">
+<h2 id="en-7-h"><span class="num">7.</span> How information is protected</h2>
+<ul><li><strong>Storage:</strong> The app keeps its information in its own storage area, which Android closes to other apps. Files saved to the gallery are the exception.</li><li><strong>Lock:</strong> You can lock private tabs and the private folder with a PIN or your fingerprint. After five wrong PINs you have to wait 30 seconds before every further try.</li><li><strong>Screen:</strong> Private tabs and the private folder can’t be captured in screenshots and are not visible in the list of recent apps.</li><li><strong>Connection:</strong> The connection to websites that use HTTPS is encrypted. The app does not open sites with an invalid security certificate. If you open an unencrypted (HTTP) site in a normal tab, the address bar shows a warning sign. When a file is downloaded, cookies are only sent to the site they belong to.</li><li><strong>Limits:</strong> The app does not encrypt the files in the private folder separately. We recommend using your phone’s screen lock as well.</li><li><strong>Emails to us:</strong> Only the people who need them to answer you can see them.</li></ul>
+</section>
+<section id="en-8" aria-labelledby="en-8-h">
+<h2 id="en-8-h"><span class="num">8.</span> Cookies</h2>
+<p>Cookies are small pieces of information that websites store on your phone, mostly to remember that you are signed in. The developer does not use cookies to collect information about you and does no personalised advertising.</p>
+<ul><li>In normal tabs, the site you visit and other sites that are part of its pages can store cookies. In private tabs, cookies of other sites are blocked.</li><li>To delete cookies, go to Settings &gt; Clear browsing data and choose “Cookies and site data”. This signs you out of websites.</li><li>If you don’t want cookies to stay, use private tabs and close all of them when you are done.</li></ul>
+</section>
+<section id="en-9" aria-labelledby="en-9-h">
+<h2 id="en-9-h"><span class="num">9.</span> Sharing, processing by others, transfers abroad</h2>
+<p>The developer does not give or sell user information handled in the app to third parties. The information described in section 3 goes directly from your phone to the website or service concerned and does not pass through the developer. The developer makes no automated decisions based on user information.</p>
+<p>We receive emails through Google’s email service (Gmail). If you write to us, your message is therefore kept abroad as follows:</p>
+<ul><li><strong>Company:</strong> Google LLC (googlekrsupport@google.com)</li><li><strong>What it does for us:</strong> Receives and stores the emails sent to us</li><li><strong>Information:</strong> Your email address and whatever you write or attach</li><li><strong>Countries:</strong> The United States and other countries where Google has data centres</li><li><strong>When and how:</strong> Over the internet, when you send the email</li><li><strong>Kept for:</strong> Until your request has been dealt with and we delete the email</li><li><strong>How to refuse:</strong> If you don’t write to us by email, nothing is transferred. We then can’t answer you by email.</li></ul>
+<p>Otherwise the developer does not have other companies process personal information and does not transfer it abroad.</p>
+</section>
+<section id="en-10" aria-labelledby="en-10-h">
+<h2 id="en-10-h"><span class="num">10.</span> Your rights</h2>
+<p>You can ask to see, correct or delete the personal information the developer processes about you (your emails to us), or ask us to stop processing it. Write to the address in section 12. After checking that the request comes from you, we deal with it within the time set by law and tell you the result. A legal guardian can exercise the rights of a child under 14, and someone you have authorised can make the request for you.</p>
+<p>You can view, change and delete the information on your phone yourself in the app.</p>
+</section>
+<section id="en-11" aria-labelledby="en-11-h">
+<h2 id="en-11-h"><span class="num">11.</span> Children</h2>
+<p>The app is made for adults and is not directed at children. The developer does not collect personal information from children under 14.</p>
+</section>
+<section id="en-12" aria-labelledby="en-12-h">
+<h2 id="en-12-h"><span class="num">12.</span> Contact</h2>
+<p>Please send questions, requests and complaints about privacy to:</p>
+<ul><li>Developer: Shark Browser</li><li>Person responsible for privacy: Seungchan Back</li><li>Email: sharkbrowserapp@gmail.com</li></ul>
+</section>
+<section id="en-13" aria-labelledby="en-13-h">
+<h2 id="en-13-h"><span class="num">13.</span> Where to get help in Korea</h2>
+<p>If you think your privacy has been violated, you can ask these institutions in the Republic of Korea for advice or file a report:</p>
+<ul><li>Personal Information Dispute Mediation Committee: 1833-6972, <a href="https://www.kopico.go.kr" rel="noopener">www.kopico.go.kr</a></li><li>Privacy Infringement Report Center (KISA): 118, <a href="https://privacy.kisa.or.kr" rel="noopener">privacy.kisa.or.kr</a></li><li>Supreme Prosecutors’ Office: 1301, <a href="https://www.spo.go.kr" rel="noopener">www.spo.go.kr</a></li><li>Korean National Police Agency: 182, <a href="https://ecrm.cyber.go.kr" rel="noopener">ecrm.cyber.go.kr</a></li></ul>
+</section>
+<section id="en-14" aria-labelledby="en-14-h">
+<h2 id="en-14-h"><span class="num">14.</span> Changes to this policy</h2>
+<p>You can read this policy on its web page and in the app under Settings &gt; About &gt; Privacy policy. The address of the web page is on the Shark Browser page on Google Play.</p>
+<p>If the policy changes, we announce on that web page what is different at least 7 days before the change takes effect. Earlier versions stay available there. The policy inside the app changes when you update the app.</p>
+<p>If the Korean and the English version differ, the Korean version applies.</p>
+</section>
+<p class="other"><a href="#en">Back to the start</a></p>
+</article>
+</main>
+<script>
+// A filled-in place needs no yellow mark any more; an email address becomes a link.
+document.querySelectorAll('mark.fill').forEach(function (mark) {
+  var text = mark.textContent.trim();
+  if (text.charAt(0) === '[') return;
+  var node = document.createTextNode(text);
+  if (/^[^@\s]+@[^@\s]+$/.test(text)) {
+    var link = document.createElement('a');
+    link.href = 'mailto:' + text;
+    link.appendChild(node);
+    node = link;
+  }
+  mark.parentNode.replaceChild(node, mark);
+});
+</script>
+</body>
+</html>
